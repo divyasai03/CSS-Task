@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <style>
+        body {
+    background: #a8ff78;
+    background: -webkit-linear-gradient(to right, #78ffd6, #a8ff78);
+    background: linear-gradient(to right, #78ffd6, #a8ff78);
+}
+
+.parent {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(2px);
+    border-radius: 10px;
+    width: 25%;
+    margin: 5% auto 10% auto;
+    padding: 20px 30px;
+    text-align: left;
+    font-family: sans-serif;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.parent h1 {
+    text-align: center;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.form-field {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-field label {
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.form-field input {
+    padding: 12px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 80%;
+}
+
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5%;
+}
+
+.form-field input[type="file"] {
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+    width: 50%;
+}
+
+.form-field button {
+    background-color: slateblue;
+    color: white;
+    border: none;
+    width: 83%;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: auto !important;
+}
+    </style>
+</head>
+
+<body>
+    <center>
+        <form class="parent" action="LoginPage.html" method="">
+            <h1>Registration Page</h1>
+
+            <div class="form-field">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter your name" name="Name" required />
+            </div>
+
+
+            <div class="form-field">
+                <label for="email-id">Email</label>
+                <input type="email" id="email-id" placeholder="Enter your email" name="Email-Id" required />
+            </div>
+
+            <div class="form-field">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" name="Password" required />
+            </div>
+
+            <div class="form-field">
+                <label for="number">Mobile Number</label>
+                <input type="number" id="number" placeholder="Enter your mobile number" name="Mobile Number" required />
+            </div>
+
+            <div class="form-field">
+                <label for="address">Address</label>
+                <input type="textarea" id="address" placeholder="Enter your address" name="Address" required />
+            </div>
+
+            <div class="form-checkbox">
+                <p>
+                    <label for="gender">Gender</label>
+                    <input type="radio" id="male" name="gender" value="male" required />
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female" required />
+                    <label for="female">Female</label>
+                </p>
+            </div>
+
+            <div class="form-checkbox">
+                <p>
+                    <label for="Education">Education</label>
+                    <input type="checkbox" id="10" name="education" value="X" />
+                    <label for="10"> X </label>
+                    <input type="checkbox" id="inter" name="education" value="Inter" />
+                    <label for="inter">Inter</label>
+                    <input type="checkbox" id="diploma" name="education" value="Diploma" />
+                    <label for="diploma">Diploma</label>
+                    <input type="checkbox" id="btech" name="education" value="Btech" />
+                    <label for="btech">BTech</label>
+                </p>
+            </div>
+
+
+            <div class="form-field">
+                <label for="profile_photo">Profile Photo</label>
+                <input type="file" id="profile_photo" name="Profile Photo" required />
+            </div>
+
+            <div class="form-field">
+                <button>Register</button>
+            </div>
+
+        </form>
+    </center>
+</body>
+
+</html>
